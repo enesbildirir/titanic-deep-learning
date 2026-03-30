@@ -88,11 +88,11 @@ Tüm modeller aynı n_steps ile eğitildiğinden accuracy en yüksek olan tercih
 
 | Model | Accuracy | Precision | Recall | F1 | AUC |
 |-------|----------|-----------|--------|----|-----|
-| NumPy (1 Gizli) | — | — | — | — | — |
-| NumPy (2 Gizli) | — | — | — | — | — |
-| NumPy (Reg+BN) | — | — | — | — | — |
-| Sklearn MLP | — | — | — | — | — |
-| PyTorch | — | — | — | — | — |
+| NumPy (1 Gizli) | 0.7836 | 0.7619 | 0.6275 | 0.6882 | 0.8259 |
+| NumPy (2 Gizli) | 0.7761 | 0.7333 | 0.6471 | 0.6875 | 0.8176 |
+| NumPy (Reg+BN)  | 0.7164 | 0.6140 | 0.6863 | 0.6481 | 0.7479 |
+| Sklearn MLP     | 0.7612 | 0.7317 | 0.5882 | 0.6522 | 0.8309 |
+| PyTorch         | 0.7761 | 0.7442 | 0.6275 | 0.6809 | 0.8117 |
 
 *Sonuçlar `results/` klasöründeki grafiklerde de görülmektedir.*
 
