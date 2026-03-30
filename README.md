@@ -82,8 +82,6 @@ Tüm modeller aynı n_steps ile eğitildiğinden accuracy en yüksek olan tercih
 
 ## Results
 
-> Not: Gerçek sayısal sonuçları notebook çalıştırdıktan sonra aşağıya ekleyin.
-
 ### Performans Özeti
 
 | Model | Accuracy | Precision | Recall | F1 | AUC |
